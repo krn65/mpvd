@@ -1,4 +1,49 @@
 cve_id,description
+CVE-2026-9309,Firefox for iOS Reader View did not properly escape HTML tags in JSON-LD metadata. A malicious page could inject markup that changed Reader View behavior and leaked sensitive URL parameters. These parameters could then be used to access internal pages potentially resulting in arbitrary JavaScript execution in an internal origin. This vulnerability was fixed in Firefox for iOS 151.2.
+CVE-2026-9308,Firefox for iOS Reader View replaced page content in its HTML template before replacing other internal placeholders. A malicious page could include a placeholder string that was later substituted with JSON-LD data potentially resulting in arbitrary JavaScript execution. This vulnerability was fixed in Firefox for iOS 151.2.
+CVE-2026-9078,Firefox for iOS displayed specially crafted right-to-left (RTL) and internationalized domain names (IDNs) incorrectly in link preview UI surfaces. A crafted RTL hostname could visually reorder portions of the displayed domain causing attacker-controlled sites to appear as trusted origins. This vulnerability was fixed in Firefox for iOS 151.1.
+CVE-2026-8975,Memory safety bugs present in Thunderbird 140.10 and Thunderbird 150. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 151 Firefox ESR 115.36 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8974,Memory safety bugs present in Thunderbird 140.10 and Thunderbird 150. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8973,Memory safety bugs present in Thunderbird 150. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8972,Privilege escalation in the WebRTC: Audio/Video component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8971,Same-origin policy bypass in the Networking: JAR component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8970,Privilege escalation in the Security component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8969,Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8968,Denial-of-service due to invalid pointer in the Audio/Video: Web Codecs component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8967,Information disclosure in the Graphics: WebGPU component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8966,Information disclosure in the IP Protection component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8965,Information disclosure in the DOM: Security component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8964,Spoofing issue in the Popup Blocker component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8963,Spoofing issue in the Web Speech component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8962,Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8961,Spoofing issue in the Form Autofill component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8960,Spoofing issue in WebExtensions. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8959,Sandbox escape due to incorrect boundary conditions in the Widget: Win32 component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8958,Information disclosure sandbox escape in the Security: Process Sandboxing component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8957,Privilege escalation in the Enterprise Policies component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8956,Integer overflow in the Networking: JAR component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8955,Privilege escalation in the DOM: Workers component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8954,Incorrect boundary conditions integer overflow in the Audio/Video component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8953,Sandbox escape due to use-after-free in the Disability Access APIs component. This vulnerability was fixed in Firefox 151 Firefox ESR 115.36 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8952,Privilege escalation in the Application Update component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8951,Spoofing issue in the Toolbar component in Firefox for Android. This vulnerability was fixed in Firefox 151.
+CVE-2026-8950,Same-origin policy bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8949,Integer overflow in the Widget: Win32 component. This vulnerability was fixed in Firefox 151 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8948,Same-origin policy bypass in the DOM: Networking component. This vulnerability was fixed in Firefox 151 and Thunderbird 151.
+CVE-2026-8947,Use-after-free in the DOM: Bindings (WebIDL) component. This vulnerability was fixed in Firefox 151 Firefox ESR 115.36 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8946,Incorrect boundary conditions in the Audio/Video: Web Codecs component. This vulnerability was fixed in Firefox 151 Firefox ESR 115.36 Firefox ESR 140.11 Thunderbird 151 and Thunderbird 140.11.
+CVE-2026-8945,Sandbox escape in Firefox and Firefox Focus for Android. This vulnerability was fixed in Firefox 151.
+CVE-2026-8706,Firefox for iOS hosted Reader mode on an unauthenticated local web server allowing another application on the same device to request arbitrary URLs and receive the response rendered with the signed-in user's cookies. This vulnerability was fixed in Firefox for iOS 151.0.
+CVE-2026-8401,Sandbox escape in the Profile Backup component. This vulnerability was fixed in Firefox 150.0.3.
+CVE-2026-8391,Other issue in the JavaScript Engine component. This vulnerability was fixed in Firefox 150.0.3.
+CVE-2026-8390,Use-after-free in the JavaScript: WebAssembly component. This vulnerability was fixed in Firefox 150.0.3.
+CVE-2026-8389,JIT miscompilation in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 150.0.3.
+CVE-2026-8388,Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 150.0.3.
+CVE-2026-8094,Other issue in the WebRTC component. This vulnerability was fixed in Firefox ESR 140.10.2.
+CVE-2026-8093,Memory safety bugs present in Firefox 150.0.1. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 150.0.2.
+CVE-2026-8092,Memory safety bugs present in Firefox ESR 115.35.1 Firefox ESR 140.10.1 and Firefox 150.0.1. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 150.0.2 Firefox ESR 140.10.2 and Firefox ESR 115.35.2.
+CVE-2026-8091,Incorrect boundary conditions in the Audio/Video: Playback component. This vulnerability was fixed in Firefox 150 Thunderbird 150 Firefox ESR 140.10.1 Thunderbird 140.10.1 and Firefox ESR 115.35.2.
+CVE-2026-8090,Use-after-free in the DOM: Networking component. This vulnerability was fixed in Firefox 150.0.2 Firefox ESR 140.10.2 and Firefox ESR 115.35.2.
 CVE-2026-7324,Memory safety bugs present in Thunderbird 150.0.0. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 150.0.1 and Thunderbird 150.0.1.
 CVE-2026-7323,Memory safety bugs present in Thunderbird ESR 140.10.0 and Thunderbird 150.0.0. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 150.0.1 Firefox ESR 140.10.1 Thunderbird 150.0.1 and Thunderbird 140.10.1.
 CVE-2026-7322,Memory safety bugs present in Thunderbird ESR 140.10.0 and Thunderbird 150.0.0. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 150.0.1 Firefox ESR 140.10.1 Firefox ESR 115.35.1 Thunderbird 150.0.1 and Thunderbird 140.10.1.
@@ -45,11 +90,15 @@ CVE-2026-6749,Information disclosure due to uninitialized memory in the Graphics
 CVE-2026-6748,Uninitialized memory in the Audio/Video: Web Codecs component. This vulnerability was fixed in Firefox 150 Firefox ESR 140.10 Thunderbird 150 and Thunderbird 140.10.
 CVE-2026-6747,Use-after-free in the WebRTC component. This vulnerability was fixed in Firefox 150 Firefox ESR 140.10 Thunderbird 150 and Thunderbird 140.10.
 CVE-2026-6746,Use-after-free in the DOM: Core & HTML component. This vulnerability was fixed in Firefox 150 Firefox ESR 115.35 Firefox ESR 140.10 Thunderbird 150 and Thunderbird 140.10.
+CVE-2026-57963,An attacker who can send HTML chat messages (via Matrix or XMPP) can inject arbitrary styled content phishing links and CSS that manipulates the chat UI. This vulnerability was fixed in Thunderbird 152.0.1 and Thunderbird 140.12.1.
+CVE-2026-57962,A malicious LDAP server which a Thunderbird user is configured to query for address-book autocomplete can stash arbitrarily large amounts of attacker-supplied data into the Thunderbird LDAP client until it crashes due to memory exhaustion. This vulnerability was fixed in Thunderbird 152.0.1 and Thunderbird 140.12.1.
 CVE-2026-5735,Memory safety bugs present in Firefox 149.0.1 and Thunderbird 149.0.1. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 149.0.2 and Thunderbird < 149.0.2.
 CVE-2026-5734,Memory safety bugs present in Firefox ESR 140.9.0 Thunderbird ESR 140.9.0 Firefox 149.0.1 and Thunderbird 149.0.1. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 149.0.2 Firefox ESR < 140.9.1 Thunderbird < 149.0.2 and Thunderbird < 140.9.1.
 CVE-2026-5733,Incorrect boundary conditions in the Graphics: WebGPU component. This vulnerability affects Firefox < 149.0.2 and Thunderbird < 149.0.2.
 CVE-2026-5732,Incorrect boundary conditions integer overflow in the Graphics: Text component. This vulnerability affects Firefox < 149.0.2 Firefox ESR < 140.9.1 Thunderbird < 149.0.2 and Thunderbird < 140.9.1.
 CVE-2026-5731,Memory safety bugs present in Firefox ESR 115.34.0 Firefox ESR 140.9.0 Thunderbird ESR 140.9.0 Firefox 149.0.1 and Thunderbird 149.0.1. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 149.0.2 Firefox ESR < 115.34.1 Firefox ESR < 140.9.1 Thunderbird < 149.0.2 and Thunderbird < 140.9.1.
+CVE-2026-53900,Firefox for iOS preserved cookies set on the initial PDF request across cross-origin HTTP redirects in TemporaryDocument allowing a malicious site to inject arbitrary cookies into requests to an unrelated target domain. This vulnerability was fixed in Firefox for iOS 152.0.
+CVE-2026-53899,Firefox for iOS used partial domain matching when attaching cookies to PDF requests allowing a malicious site on a suffix domain to receive cookies belonging to the target site. This vulnerability was fixed in Firefox for iOS 152.0.
 CVE-2026-4729,Memory safety bugs present in Firefox 148 and Thunderbird 148. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 149 and Thunderbird < 149.
 CVE-2026-4728,Spoofing issue in the Privacy: Anti-Tracking component. This vulnerability affects Firefox < 149 and Thunderbird < 149.
 CVE-2026-4727,Denial-of-service in the Libraries component in NSS. This vulnerability affects Firefox < 149 and Thunderbird < 149.
@@ -156,6 +205,51 @@ CVE-2026-24869,Use-after-free in the Layout: Scrolling and Overflow component. T
 CVE-2026-24868,Mitigation bypass in the Privacy: Anti-Tracking component. This vulnerability affects Firefox < 147.0.2.
 CVE-2026-2447,Heap buffer overflow in libvpx. This vulnerability affects Firefox < 147.0.4 Firefox ESR < 140.7.1 Firefox ESR < 115.32.1 Thunderbird < 140.7.2 and Thunderbird < 147.0.2.
 CVE-2026-2032,Malicious scripts that interrupt new tab page loading could cause desynchronization between the address bar and page content allowing the attacker to spoof arbitrary HTML under a trusted domain. This vulnerability affects Firefox for iOS < 147.2.1.
+CVE-2026-14241,Memory safety bugs present in Firefox 152.0.3. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 152.0.4.
+CVE-2026-12330,Incorrect boundary conditions in the Internationalization component. This vulnerability was fixed in Firefox ESR 140.12 Firefox ESR 115.37 and Thunderbird 140.12.
+CVE-2026-12329,Memory safety bug fixed in Thunderbird ESR 140.12. This vulnerability was fixed in Firefox ESR 140.12 and Thunderbird 140.12.
+CVE-2026-12328,Memory safety bugs present in Firefox ESR 115.36 Firefox ESR 140.11 Thunderbird ESR 140.11 Firefox 151 and Thunderbird 151. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12327,Memory safety bugs present in Firefox ESR 140.11 Thunderbird ESR 140.11 Firefox 151 and Thunderbird 151. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12326,Memory safety bugs present in Firefox 151 and Thunderbird 151. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12325,Denial-of-service in the Graphics: ImageLib component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12324,Incorrect boundary conditions in the Graphics: CanvasWebGL component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12323,Spoofing issue in the DOM: Core & HTML component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12322,Clickjacking issue in the Widget: Gtk component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12321,JIT miscompilation in the JavaScript: WebAssembly component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12320,Information disclosure in the Password Manager component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12319,Denial-of-service in the Audio/Video: Playback component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12318,Incorrect boundary conditions in the Libraries component in NSS. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12317,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12316,Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12315,Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12314,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12313,Information disclosure sandbox escape in the Security: Process Sandboxing component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12312,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12311,Information disclosure sandbox escape in the Security: Process Sandboxing component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12310,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12309,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12308,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12307,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12306,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12305,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12304,Same-origin policy bypass in the Networking: Cookies component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12303,Information disclosure due to incorrect boundary conditions in the Graphics: WebGPU component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12302,Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12301,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12300,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12299,JIT miscompilation in the DOM: Core & HTML component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12298,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12297,Sandbox escape due to incorrect boundary conditions in the Networking component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12296,Sandbox escape in the Security: Process Sandboxing component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12295,Sandbox escape in the DOM: Navigation component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12294,Sandbox escape in the DOM: Workers component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12293,Use-after-free in the Graphics: WebGPU component. This vulnerability was fixed in Firefox 152 and Thunderbird 152.
+CVE-2026-12292,Incorrect boundary conditions in the Web Audio component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12291,Use-after-free in the Networking: HTTP component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12290,Memory safety bug fixed in Firefox 152. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-12289,Privilege escalation in the Graphics: WebRender component. This vulnerability was fixed in Firefox 152 Firefox ESR 140.12 Firefox ESR 115.37 Thunderbird 152 and Thunderbird 140.12.
+CVE-2026-10702,JIT miscompilation in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 151.0.3.
+CVE-2026-10701,Incorrect boundary conditions in the Graphics: Text component. This vulnerability was fixed in Firefox 151.0.3.
 CVE-2026-0892,Memory safety bugs present in Firefox 146 and Thunderbird 146. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 147 and Thunderbird < 147.
 CVE-2026-0891,Memory safety bugs present in Firefox ESR 140.6 Thunderbird ESR 140.6 Firefox 146 and Thunderbird 146. Some of these bugs showed evidence of memory corruption and we presume that with enough effort some of these could have been exploited to run arbitrary code. This vulnerability affects Firefox < 147 Firefox ESR < 140.7 Thunderbird < 147 and Thunderbird < 140.7.
 CVE-2026-0890,Spoofing issue in the DOM: Copy & Paste and Drag & Drop component. This vulnerability affects Firefox < 147 Firefox ESR < 140.7 Thunderbird < 147 and Thunderbird < 140.7.
