@@ -24,6 +24,7 @@ cwe_id,entry_type,title,description
 158,weakness,CWE-158: Improper Neutralization of Null Byte or NUL Character,"The product receives input from an upstream component, but it does not neutralize or incorrectly neutralizes NUL characters or null bytes when they are sent to a downstream component."
 189,category,CWE CATEGORY: Numeric Errors,Weaknesses in this category are related to improper calculation or conversion of numbers.
 190,weakness,CWE-190: Integer Overflow or Wraparound,"The product performs a calculation that can produce an integer overflow or wraparound when the logic assumes that the resulting value will always be larger than the original value. This occurs when an integer value is incremented to a value that is too large to store in the associated representation. When this occurs, the value may become a very small or negative number."
+193,weakness,CWE-193: Off-by-one Error,"A product calculates or uses an incorrect maximum or minimum value that is 1 more, or 1 less, than the correct value."
 199,category,CWE CATEGORY: Information Management Errors,Weaknesses in this category are related to improper handling of sensitive information.
 200,weakness,CWE-200: Exposure of Sensitive Information to an Unauthorized Actor,The product exposes sensitive information to an actor that is not explicitly authorized to have access to that information.
 203,weakness,CWE-203: Observable Discrepancy,The product behaves differently or sends different responses under different circumstances in a way that is observable to an unauthorized actor.
