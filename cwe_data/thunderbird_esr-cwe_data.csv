@@ -14,6 +14,7 @@ cwe_id,entry_type,title,description
 287,weakness,CWE-287: Improper Authentication,"When an actor claims to have a given identity, the product does not prove or insufficiently proves that the claim is correct."
 295,weakness,CWE-295: Improper Certificate Validation,"The product does not validate, or incorrectly validates, a certificate."
 326,weakness,CWE-326: Inadequate Encryption Strength,"The product stores or transmits sensitive data using an encryption scheme that is theoretically sound, but is not strong enough for the level of protection required."
+327,weakness,CWE-327: Use of a Broken or Risky Cryptographic Algorithm,The product uses a broken or risky cryptographic algorithm or protocol.
 346,weakness,CWE-346: Origin Validation Error,The product does not properly verify that the source of data or communication is valid.
 399,category,CWE CATEGORY: Resource Management Errors,Weaknesses in this category are related to improper management of system resources.
 416,weakness,CWE-416: Use After Free,"The product reuses or references memory after it has been freed. At some point afterward, the memory may be allocated again and saved in another pointer, while the original pointer references a location somewhere within the new allocation. Any operations using the original pointer are no longer valid because the memory ""belongs"" to the code that operates on the new pointer."

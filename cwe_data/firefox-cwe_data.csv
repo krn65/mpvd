@@ -1,5 +1,5 @@
 cwe_id,entry_type,title,description
-17,category,CWE CATEGORY: DEPRECATED: Code,"This entry has been deprecated. It was originally used for organizing the Development View ( CWE-699 ) and some other views, but it introduced unnecessary complexity and depth to the resulting tree."
+17,category,CWE CATEGORY: DEPRECATED: Code,"This entry has been deprecated. It was originally used for organizing the Development View (CWE-699) and some other views, but it introduced unnecessary complexity and depth to the resulting tree."
 19,category,CWE CATEGORY: Data Processing Errors,Weaknesses in this category are typically found in functionality that processes data. Data processing is the manipulation of input to retrieve or save information.
 20,weakness,CWE-20: Improper Input Validation,"The product receives input or data, but it does not validate or incorrectly validates that the input has the properties that are required to process the data safely and correctly."
 22,weakness,CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),"The product uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the product does not properly neutralize special elements within the pathname that can cause the pathname to resolve to a location that is outside of the restricted directory."
@@ -53,6 +53,7 @@ cwe_id,entry_type,title,description
 311,weakness,CWE-311: Missing Encryption of Sensitive Data,The product does not encrypt sensitive or critical information before storage or transmission.
 312,weakness,CWE-312: Cleartext Storage of Sensitive Information,The product stores sensitive information in cleartext within a resource that might be accessible to another control sphere.
 319,weakness,CWE-319: Cleartext Transmission of Sensitive Information,The product transmits sensitive or security-critical data in cleartext in a communication channel that can be sniffed by unauthorized actors.
+325,weakness,CWE-325: Missing Cryptographic Step,"The product does not implement a required step in a cryptographic algorithm, resulting in weaker encryption than advertised by the algorithm."
 326,weakness,CWE-326: Inadequate Encryption Strength,"The product stores or transmits sensitive data using an encryption scheme that is theoretically sound, but is not strong enough for the level of protection required."
 327,weakness,CWE-327: Use of a Broken or Risky Cryptographic Algorithm,The product uses a broken or risky cryptographic algorithm or protocol.
 338,weakness,CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG),"The product uses a Pseudo-Random Number Generator (PRNG) in a security context, but the PRNG's algorithm is not cryptographically strong."
@@ -144,7 +145,7 @@ cwe_id,entry_type,title,description
 1007,weakness,CWE-1007: Insufficient Visual Distinction of Homoglyphs Presented to User,"The product displays information or identifiers to a user, but the display mechanism does not make it easy for the user to distinguish between visually similar or identical glyphs (homoglyphs), which may cause the user to misinterpret a glyph and perform an unintended, insecure action."
 1021,weakness,CWE-1021: Improper Restriction of Rendered UI Layers or Frames,The web application does not restrict or incorrectly restricts frame objects or UI layers that belong to another application or domain.
 1104,weakness,CWE-1104: Use of Unmaintained Third Party Components,The product relies on third-party components that are not actively supported or maintained by the original developer or a trusted proxy for the original developer.
-1187,weakness,CWE-1187: DEPRECATED: Use of Uninitialized Resource,This entry has been deprecated because it was a duplicate of CWE-908 . All content has been transferred to CWE-908 .
+1187,weakness,CWE-1187: DEPRECATED: Use of Uninitialized Resource,This entry has been deprecated because it was a duplicate of CWE-908. All content has been transferred to CWE-908.
 1188,weakness,CWE-1188: Initialization of a Resource with an Insecure Default,"The product initializes or sets a resource with a default that is intended to be changed by the product's installer, administrator, or maintainer, but the default is not secure."
 1260,weakness,CWE-1260: Improper Handling of Overlap Between Protected Memory Ranges,"The product allows address regions to overlap, which can result in the bypassing of intended memory protection."
 1275,weakness,CWE-1275: Sensitive Cookie with Improper SameSite Attribute,"The SameSite attribute for sensitive cookies is not set, or an insecure value is used."
