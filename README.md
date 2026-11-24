@@ -1,7 +1,7 @@
 # mpvd (Mozilla Products Vulnerability Dataset)
 
 ### Update
-- The following information is up-to-date as of October 02, 2026.
+- The following information is up-to-date as of November 24, 2026.
 - The data will be updated periodically to account for new vulnerabilities provided in security advisories for updates to Mozilla products.
 
 ### Disclaimer
@@ -31,12 +31,14 @@ The `product_data` folder contains a `.csv` file for each product that provides 
 
 The `product_bug_ids` folder contains a `.txt` file for each product that provides a list of Bug IDs found within the security advisories for each product. There is also a file titled `all_bug_ids-unique.txt` that provides a combined list of all the Bug IDs from all products which is sorted with duplicates removed.
 
-Only source code files that have the following file extensions are scraped and part of the dataset: `.js`, `.java`, `.c`, `.cc`, `.cpp`, `.c++`, `.cp`, `.cxx`, `.h`, `.hh`, `.hpp`, `.py`
+Eligible file types depend on how the revision was collected. The Firefox GitHub route also supports selected build and configuration inputs, such as WebIDL definitions and `StaticPrefList.yaml`.
 
 The `source_code-vulnerable.7z` file contains a folder of `"vulnerable"` (older) versions of source code files for all products before a vulnerability was fixed. The `source_code-fixed.7z` file contains a folder of `"fixed"` (newer) versions of source code files for all products after a vulnerability was fixed.
 
 - **Note:** A scraped `"vulnerable"` source code file is not necessarily the original state of the file which created the vulnerability. It is just the last instance of the file where the vulnerability was still present (aka the parent revision which comes before the revision that fixed the vulnerability).
 
-Each source code filename is labeled as `bug_id`-`revision_id`-`status`-`original_filename`.`extension`. The `bug_id` refers to the Bugzilla entry. The `revision_id` refers to the commit ([Phabricator](https://phabricator.services.mozilla.com/)) or revision ([Mercurial](https://hg.mozilla.org/)) ID for the files related to the Bugzilla entry of the Bug ID. The `status` refers to either `vulnerable` (old) or `fixed` (new) source code. The `original_filename` represents the name of the file that was changed. When writing the file, the filename was adjusted by replacing backslashes (`\`) with underscores (`_`). The `extension` refers to the file extension.
+Each source code filename is labeled as `bug_id`-`revision_id`-`status`-`original_filename`.`extension`. The `bug_id` refers to the Bugzilla entry. The `revision_id` identifies the revision for that file version, resolved through [Phabricator](https://phabricator.services.mozilla.com/), [Mercurial](https://hg.mozilla.org/), or the [Firefox repository on GitHub](https://github.com/mozilla-firefox/firefox). The `status` refers to either `vulnerable` (old) or `fixed` (new) source code. The `original_filename` represents the name of the file that was changed. When writing the file, the filename was adjusted by replacing backslashes (`\`) with underscores (`_`). The `extension` refers to the file extension.
 
-Both `.7z` files contain `10,343` source code files from all Mozilla products with a variety of file extensions. Only `3,175` of the total `5,599` unique Bug IDs are represented from the downloaded source code files. Only instances of source code files that have content (not empty) for both the `fixed` and `vulnerable` versions are included in the dataset. For example, if a source code file was created or deleted between a revision (current and parent), then that file is ignored. As stated earlier, this is due to unavailable data or other issues encountered while scraping or parsing the associated product security advisory data. Only Bugzilla entries that are public, have a status of `Closed`, and available attachments (table of revisions) are considered.
+Both `.7z` files contain `11,759` source code files from all Mozilla products with a variety of file extensions. Only `4,592` of the total `6,102` unique Bug IDs are represented from the downloaded source code files. The source corpus pairs `fixed` and `vulnerable` versions. The archives may include legacy zero-byte files.
+
+Source collection considers public Bugzilla entries with a status of `Closed` that have either an attachments table or a supported explicit Firefox GitHub landing link. The collector checks supported GitHub landings first and falls back to review attachments when needed.

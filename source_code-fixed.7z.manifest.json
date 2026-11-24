@@ -1,9 +1,9 @@
 {
-  "archive_inputs_version": 1,
+  "archive_inputs_version": 2,
   "archive_name": "source_code-fixed.7z",
-  "file_count": 10365,
-  "generated_at": "2026-08-31T07:35:10.672792+00:00",
+  "file_count": 11759,
+  "generated_at": "2026-11-19T20:11:59.016740+00:00",
   "source_directory": "source_code-fixed",
-  "total_size": 631952248,
-  "tree_sha256": "660f7a4b99250bcd86e5ff515daf53c58921db18d680c1a6848ba369e2cc2274"
+  "total_size": 752448177,
+  "tree_sha256": "664c3b418c63083bc61890d8ab078c124afdb44a565faf61f0868b18302620be"
 }

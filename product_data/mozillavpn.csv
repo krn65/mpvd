@@ -1,2 +1,3 @@
 mozillavpn_version,cve_id,advisory,title,reporter,impact,description,bug_id
 2.7.1,['CVE-2022-0517'],2022-08,Local privilege escalation vis uncontrolled OpenSSL search path,"DoHyun Lee (@l33d0hyun) of DNSLab, Korea University",high,Mozilla VPN can load an OpenSSL configuration file from an unsecured directory. A user or attacker with limited privileges could leverage this to launch arbitrary code with SYSTEM privilege.,[1752291]
+2.3,['CVE-2021-29978'],2021-31,Multiple low security issues were discovered in a security audit of Mozilla VPN 2.0 branch,Cure53,low,Multiple low security issues were discovered and fixed in a security audit of Mozilla VPN 2.x branch as part of a 3rd party security audit.,
