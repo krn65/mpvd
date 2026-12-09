@@ -1,9 +1,9 @@
 {
   "archive_inputs_version": 2,
   "archive_name": "source_code-vulnerable.7z",
-  "file_count": 11759,
-  "generated_at": "2026-11-19T20:14:42.836320+00:00",
+  "file_count": 12920,
+  "generated_at": "2026-11-29T05:41:32.838215+00:00",
   "source_directory": "source_code-vulnerable",
-  "total_size": 748824276,
-  "tree_sha256": "28af2f935cc987df303028c2525afcda5bc34215357822e701b3d3774655eb94"
+  "total_size": 838877147,
+  "tree_sha256": "d0424cc0b1873b3e420f6fd550ef0c942c89fe94f6ddbe48a035a02e5773c83f"
 }
