@@ -10,6 +10,18 @@
 
 ### Checking a download
 
+From the repository root, run the offline validator with Python 3.9+ and `bsdtar` with 7z support. macOS includes it. On Debian or Ubuntu, install `libarchive-tools`. No Python packages or collection receipts are required.
+
+```sh
+python3 validate.py
+```
+
+The script checks `SHA256SUMS`, validates Bugzilla IDs and revision-based filenames in `source_pairs.csv`, and streams both archives without unpacking them to disk. It checks archive names, hashes, file counts and total sizes against the manifests, rejects duplicate or missing indexed files, and verifies both uncompressed file hashes for each pair. The current release has 49 checksums and 1,419 pairs. The script reports the first failure and exits with a nonzero status.
+
+These checks establish consistency within the download. They do not reconstruct the original input tree or independently verify commit ancestry.
+
+### Checking only the checksums
+
 Run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux from the repository root. Use the checksum list from the same trusted revision as the data. It covers the data tables, ID lists, enrichment metadata, source pair index, archives and their manifests. Each archive manifest records a hash of the compressed file (`archive_sha256`) and a separate fingerprint of its input tree (`tree_sha256`).
 
 ### Choosing source pairs
