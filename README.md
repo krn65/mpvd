@@ -8,6 +8,16 @@
 - The dataset is not 100% complete due to unavailable data or other issues encountered while scraping and parsing.
 - Noisy data might be present in relation to the provided `vulnerable` and `fixed` source code files. This noisy data comes from files that might be considered irrelevant such as those with certain file extensions or keywords within the filename (e.g. `test`, `readme`, etc.). Although steps have been taken to mitigate these files in the overall dataset, they might still exist in some manner.
 
+### Checking a download
+
+Run `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux from the repository root. Use the checksum list from the same trusted revision as the data. It covers the data tables, ID lists, enrichment metadata, source pair index, archives and their manifests. Each archive manifest records a hash of the compressed file (`archive_sha256`) and a separate fingerprint of its input tree (`tree_sha256`).
+
+### Choosing source pairs
+
+Use [source_pairs.csv](source_pairs.csv) when you need an explicit revision relationship. Each row links a Bugzilla ID to a repository, original path, fixing commit, parent revision, both archive member names and SHA-256 hashes of their uncompressed bytes. The index includes only commit/parent pairs supported by matching local collection receipts. It can contain multiple rows per bug. Treat revision IDs and hashes as strings.
+
+The archives also contain historical files without this evidence. Some older downloads passed through HTML parsing that could alter source text. A matching checksum confirms agreement with the recorded bytes. It cannot independently establish fidelity to the original repository or prove that a file caused a vulnerability. Missing index entries indicate insufficient evidence for this index. Avoid inferring parent revisions from filename order or equal file counts, since a bug can change the same path several times.
+
 ### Summary
 
 This repository contains a dataset of source code files related to the known vulnerabilities in [Mozilla products](https://www.mozilla.org/en-US/security/known-vulnerabilities/). Advisories are available for the following products: [Firefox](https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox/), [Firefox ESR](https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox-esr/), [Firefox for iOS](https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox-for-ios/), [Firefox OS](https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox-os/), [Mozilla VPN](https://www.mozilla.org/en-US/security/known-vulnerabilities/mozilla-vpn/), [Thunderbird](https://www.mozilla.org/en-US/security/known-vulnerabilities/thunderbird/), [Thunderbird ESR](https://www.mozilla.org/en-US/security/known-vulnerabilities/thunderbird-esr/), and [SeaMonkey](https://www.mozilla.org/en-US/security/known-vulnerabilities/seamonkey/).

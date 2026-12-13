@@ -1,6 +1,7 @@
 {
   "archive_inputs_version": 2,
   "archive_name": "source_code-vulnerable.7z",
+  "archive_sha256": "75f2f718c8fef3ba6d9b6df39268d85dd7e2728ba4150a738258a55353ed5b15",
   "file_count": 12920,
   "generated_at": "2026-11-29T05:41:32.838215+00:00",
   "source_directory": "source_code-vulnerable",

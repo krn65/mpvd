@@ -1,6 +1,7 @@
 {
   "archive_inputs_version": 2,
   "archive_name": "source_code-fixed.7z",
+  "archive_sha256": "ca68b9e50b3bdf0a907ade5f00274df13124281330a612b4c177f6ca18f02ce4",
   "file_count": 12920,
   "generated_at": "2026-11-29T05:38:18.393803+00:00",
   "source_directory": "source_code-fixed",
