@@ -1,7 +1,7 @@
 # mpvd (Mozilla Products Vulnerability Dataset)
 
 ### Update
-- The following information is up-to-date as of November 29, 2026.
+- The following information is up-to-date as of December 13, 2026.
 - The data will be updated periodically to account for new vulnerabilities provided in security advisories for updates to Mozilla products.
 
 ### Disclaimer
@@ -61,6 +61,6 @@ The `source_code-vulnerable.7z` file contains a folder of `"vulnerable"` (older)
 
 Each source code filename is labeled as `bug_id`-`revision_id`-`status`-`original_filename`.`extension`. The `bug_id` refers to the Bugzilla entry. The `revision_id` identifies the revision for that file version, resolved through [Phabricator](https://phabricator.services.mozilla.com/), [Mercurial](https://hg.mozilla.org/), or the [Firefox repository on GitHub](https://github.com/mozilla-firefox/firefox). The `status` refers to either `vulnerable` (old) or `fixed` (new) source code. The `original_filename` represents the name of the file that was changed. When writing the file, the filename was adjusted by replacing backslashes (`\`) with underscores (`_`). The `extension` refers to the file extension.
 
-Each `.7z` archive contains `12,920` source code files from all Mozilla products with a variety of file extensions. Only `4,594` of the total `6,102` unique Bug IDs are represented from the downloaded source code files. The source corpus pairs `fixed` and `vulnerable` versions. The archives may include legacy zero-byte files.
+Each `.7z` archive contains `12,920` source code files from all Mozilla products with a variety of file extensions. Only `4,594` of the total `6,238` unique Bug IDs are represented from the downloaded source code files. The source corpus pairs `fixed` and `vulnerable` versions. The archives may include legacy zero-byte files.
 
 Source collection considers public Bugzilla entries with a status of `Closed` that have either an attachments table or a supported explicit Firefox GitHub landing link. The collector checks supported GitHub landings first and falls back to review attachments when needed.

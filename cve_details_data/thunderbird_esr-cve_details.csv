@@ -2,147 +2,147 @@ cve_id,cwe_id,epss_score,epss_percentile,cvss_base_score,cvss_base_severity,cvss
 CVE-2013-5607,189,3.04%,~ 88 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2013-11-20 11:00:00.000,2024-08-06 17:15:21.405,mozilla,
 CVE-2013-5606,264,2.40%,~ 85 %,5.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:N,,,,,,,,,8.6,4.9,nvd@nist.gov,,2013-11-16 15:00:00.000,2024-08-06 17:15:21.522,mozilla,
 CVE-2013-5605,20,4.44%,~ 92 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2013-11-16 15:00:00.000,2024-08-06 17:15:21.377,mozilla,Buffer Overflow
-CVE-2013-5604,119,6.49%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.510,mozilla,
+CVE-2013-5604,119,6.49%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.510,mozilla,
 CVE-2013-5602,119,5.17%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.408,mozilla,Memory Corruption
 CVE-2013-5601,,5.30%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.550,mozilla,Use After Free
 CVE-2013-5600,,5.35%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.438,mozilla,Use After Free
 CVE-2013-5599,,5.19%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.453,mozilla,Use After Free
 CVE-2013-5597,,6.27%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.584,mozilla,Use After Free
-CVE-2013-5595,119,2.09%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:N/A:P,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.440,mozilla,Buffer Overflow
+CVE-2013-5595,119,2.09%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:N/A:P,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.440,mozilla,Buffer Overflow
 CVE-2013-5592,,5.10%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.434,mozilla,Memory Corruption
 CVE-2013-5591,,4.44%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.464,mozilla,Memory Corruption
 CVE-2013-5590,,5.24%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-10-30 10:00:00.000,2024-08-06 17:15:21.675,mozilla,Memory Corruption
-CVE-2013-2566,327,84.42%,~ 100 %,5.9,MEDIUM,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N,Network,High,None,None,Unchanged,High,None,None,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-03-14 22:00:00.000,2026-05-22 10:41:19.291,mitre,
-CVE-2013-1741,189,3.89%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2013-11-16 15:00:00.000,2024-08-06 15:13:32.534,mozilla,
-CVE-2013-1739,,3.41%,~ 90 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:N/A:P,,,,,,,,,10.0,2.9,nvd@nist.gov,,2013-10-22 22:00:00.000,2024-08-06 15:13:32.238,mozilla,Memory Corruption
+CVE-2013-2566,327,78.42%,~ 100 %,5.9,MEDIUM,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N,Network,High,None,None,Unchanged,High,None,None,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-03-14 22:00:00.000,2026-05-22 10:41:19.291,mitre,
+CVE-2013-1741,189,3.92%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2013-11-16 15:00:00.000,2024-08-06 15:13:32.534,mozilla,
+CVE-2013-1739,,3.41%,~ 89 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:N/A:P,,,,,,,,,10.0,2.9,nvd@nist.gov,,2013-10-22 22:00:00.000,2024-08-06 15:13:32.238,mozilla,Memory Corruption
 CVE-2013-1737,264,2.93%,~ 88 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:P/I:N/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.377,mozilla,
 CVE-2013-1736,119,5.39%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.191,mozilla,Memory Corruption
-CVE-2013-1735,20,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.178,mozilla,Memory Corruption
-CVE-2013-1732,119,8.89%,~ 96 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.443,mozilla,Buffer Overflow
+CVE-2013-1735,20,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.178,mozilla,Memory Corruption
+CVE-2013-1732,119,8.89%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.443,mozilla,Buffer Overflow
 CVE-2013-1730,119,2.25%,~ 84 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.358,mozilla,
-CVE-2013-1726,264,0.34%,~ 19 %,6.2,MEDIUM,AV:L/AC:H/Au:N/C:C/I:C/A:C,,,,,,,,,1.9,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:31.665,mozilla,
+CVE-2013-1726,264,0.34%,~ 29 %,6.2,MEDIUM,AV:L/AC:H/Au:N/C:C/I:C/A:C,,,,,,,,,1.9,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:31.665,mozilla,
 CVE-2013-1725,119,4.01%,~ 91 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.609,mozilla,Memory Corruption
-CVE-2013-1722,399,5.69%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.395,mozilla,Use After Free
-CVE-2013-1719,119,5.44%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.221,mozilla,Memory Corruption
-CVE-2013-1718,119,5.44%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.284,mozilla,Memory Corruption
+CVE-2013-1722,399,5.69%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.395,mozilla,Use After Free
+CVE-2013-1719,119,5.44%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.221,mozilla,Memory Corruption
+CVE-2013-1718,119,5.44%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-09-18 10:00:00.000,2024-08-06 15:13:32.284,mozilla,Memory Corruption
 CVE-2013-1717,264,2.40%,~ 85 %,5.4,MEDIUM,AV:N/AC:H/Au:N/C:C/I:N/A:N,,,,,,,,,4.9,6.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.688,mozilla,
-CVE-2013-1714,264,2.09%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.319,mozilla,Cross Site Scripting
-CVE-2013-1713,264,1.62%,~ 76 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.704,mozilla,Cross Site Scripting
-CVE-2013-1712,,0.39%,~ 24 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.523,mozilla,Privilege Escalation
+CVE-2013-1714,264,2.09%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.319,mozilla,Cross Site Scripting
+CVE-2013-1713,264,1.62%,~ 77 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.704,mozilla,Cross Site Scripting
+CVE-2013-1712,,0.39%,~ 35 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.523,mozilla,Privilege Escalation
 CVE-2013-1710,20,44.82%,~ 99 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.636,mozilla,Cross Site Scripting
-CVE-2013-1709,79,1.33%,~ 71 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.649,mozilla,Cross Site Scripting
-CVE-2013-1707,119,0.33%,~ 19 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.315,mozilla,Buffer Overflow
-CVE-2013-1706,119,0.33%,~ 19 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.565,mozilla,Buffer Overflow
+CVE-2013-1709,79,1.33%,~ 73 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.649,mozilla,Cross Site Scripting
+CVE-2013-1707,119,0.33%,~ 28 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.315,mozilla,Buffer Overflow
+CVE-2013-1706,119,0.33%,~ 28 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.565,mozilla,Buffer Overflow
 CVE-2013-1702,,5.39%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:32.272,mozilla,Memory Corruption
 CVE-2013-1701,,4.59%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-08-07 01:00:00.000,2024-08-06 15:13:31.594,mozilla,Memory Corruption
 CVE-2013-1697,264,3.17%,~ 89 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.298,mozilla,
 CVE-2013-1694,20,4.60%,~ 92 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:31.704,mozilla,
-CVE-2013-1693,264,3.74%,~ 91 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:31.729,mozilla,Information Disclosure
+CVE-2013-1693,264,3.74%,~ 90 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:31.729,mozilla,Information Disclosure
 CVE-2013-1692,264,2.01%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:31.648,mozilla,
-CVE-2013-1690,119,68.72%,~ 100 %,8.8,HIGH,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H,Network,Low,None,Required,Unchanged,High,High,High,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-06-26 01:00:00.000,2025-10-22 00:05:41.588,mozilla,
+CVE-2013-1690,119,68.72%,~ 99 %,8.8,HIGH,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H,Network,Low,None,Required,Unchanged,High,High,High,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-06-26 01:00:00.000,2025-10-22 00:05:41.588,mozilla,
 CVE-2013-1687,264,3.34%,~ 89 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.816,mozilla,Cross Site Scripting
 CVE-2013-1686,399,5.40%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.674,mozilla,Memory Corruption
 CVE-2013-1685,399,3.54%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.393,mozilla,Memory Corruption
 CVE-2013-1684,399,3.54%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:31.970,mozilla,Memory Corruption
 CVE-2013-1683,,5.40%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.316,mozilla,Memory Corruption
 CVE-2013-1682,,5.40%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-06-26 01:00:00.000,2024-08-06 15:13:32.796,mozilla,Memory Corruption
-CVE-2013-1681,399,5.59%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:31.612,mozilla,Memory Corruption
-CVE-2013-1680,119,5.54%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.293,mozilla,Memory Corruption
-CVE-2013-1679,399,5.44%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.418,mozilla,Memory Corruption
-CVE-2013-1678,119,5.50%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.753,mozilla,Memory Corruption
-CVE-2013-1677,399,5.50%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.492,mozilla,Memory Corruption
-CVE-2013-1676,119,5.71%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.211,mozilla,Memory Corruption
-CVE-2013-1675,665,6.70%,~ 95 %,6.5,MEDIUM,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Network,Low,None,Required,Unchanged,High,None,None,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-05-16 10:00:00.000,2025-10-22 00:05:42.585,mozilla,Information Disclosure
+CVE-2013-1681,399,5.59%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:31.612,mozilla,Memory Corruption
+CVE-2013-1680,119,5.54%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.293,mozilla,Memory Corruption
+CVE-2013-1679,399,5.44%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.418,mozilla,Memory Corruption
+CVE-2013-1678,119,5.50%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.753,mozilla,Memory Corruption
+CVE-2013-1677,399,5.50%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.492,mozilla,Memory Corruption
+CVE-2013-1676,119,5.71%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.211,mozilla,Memory Corruption
+CVE-2013-1675,665,6.70%,~ 94 %,6.5,MEDIUM,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Network,Low,None,Required,Unchanged,High,None,None,,,134c704f-9b21-4f2e-91b3-4a467353bcc0,,2013-05-16 10:00:00.000,2025-10-22 00:05:42.585,mozilla,Information Disclosure
 CVE-2013-1674,399,5.83%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:31.590,mozilla,Use After Free
-CVE-2013-1672,264,0.33%,~ 19 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.639,mozilla,Privilege Escalation
-CVE-2013-1670,79,12.00%,~ 97 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:31.673,mozilla,Cross Site Scripting
+CVE-2013-1672,264,0.33%,~ 28 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.639,mozilla,Privilege Escalation
+CVE-2013-1670,79,12.00%,~ 96 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:31.673,mozilla,Cross Site Scripting
 CVE-2013-1669,,5.39%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 15:13:32.047,mozilla,Memory Corruption
 CVE-2013-0801,,5.39%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-05-16 10:00:00.000,2024-08-06 14:41:47.114,mozilla,Memory Corruption
 CVE-2013-0800,,3.94%,~ 91 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.183,mozilla,Out-of-Bounds
-CVE-2013-0799,119,0.39%,~ 25 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.344,mozilla,Privilege Escalation
-CVE-2013-0797,,0.41%,~ 27 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.110,mozilla,Privilege Escalation
-CVE-2013-0796,,7.95%,~ 96 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.129,mozilla,
+CVE-2013-0799,119,0.39%,~ 35 %,7.2,HIGH,AV:L/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,3.9,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.344,mozilla,Privilege Escalation
+CVE-2013-0797,,0.41%,~ 37 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.110,mozilla,Privilege Escalation
+CVE-2013-0796,,7.95%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.129,mozilla,
 CVE-2013-0795,264,3.43%,~ 90 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.132,mozilla,Privilege Escalation
 CVE-2013-0793,79,2.19%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.294,mozilla,Cross Site Scripting
 CVE-2013-0791,119,5.21%,~ 93 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:N/A:P,,,,,,,,,10.0,2.9,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.091,mozilla,Memory Corruption
-CVE-2013-0790,,4.20%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.319,mozilla,Memory Corruption
+CVE-2013-0790,,4.20%,~ 91 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.319,mozilla,Memory Corruption
 CVE-2013-0789,,4.44%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.128,mozilla,Memory Corruption
 CVE-2013-0788,,4.61%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-04-03 10:00:00.000,2024-08-06 14:41:47.068,mozilla,Memory Corruption
 CVE-2013-0787,399,6.40%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-03-11 10:00:00.000,2024-08-06 14:41:47.266,mozilla,Use After Free
-CVE-2013-0784,,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.132,mozilla,Memory Corruption
-CVE-2013-0783,,4.68%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.149,mozilla,Memory Corruption
+CVE-2013-0784,,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.132,mozilla,Memory Corruption
+CVE-2013-0783,,4.68%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.149,mozilla,Memory Corruption
 CVE-2013-0782,787,5.36%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.105,mozilla,Use After Free
 CVE-2013-0781,416,3.88%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.120,mozilla,Use After Free
 CVE-2013-0780,416,4.42%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.259,mozilla,Use After Free
 CVE-2013-0779,125,5.03%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.097,mozilla,Use After Free
 CVE-2013-0778,125,3.96%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.076,mozilla,Use After Free
 CVE-2013-0777,416,4.88%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.070,mozilla,Use After Free
-CVE-2013-0776,295,1.30%,~ 71 %,4.0,MEDIUM,AV:N/AC:H/Au:N/C:P/I:P/A:N,,,,,,,,,4.9,4.9,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.175,mozilla,Spoofing
+CVE-2013-0776,295,1.30%,~ 72 %,4.0,MEDIUM,AV:N/AC:H/Au:N/C:P/I:P/A:N,,,,,,,,,4.9,4.9,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.175,mozilla,Spoofing
 CVE-2013-0775,416,3.50%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.024,mozilla,Use After Free
-CVE-2013-0774,,1.31%,~ 71 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.126,mozilla,
+CVE-2013-0774,,1.31%,~ 72 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.126,mozilla,
 CVE-2013-0773,,2.36%,~ 85 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-02-19 23:00:00.000,2024-08-06 14:41:47.210,mozilla,
 CVE-2013-0771,787,5.33%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.077,mozilla,Use After Free
 CVE-2013-0770,,5.85%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.150,mozilla,Memory Corruption
-CVE-2013-0769,,5.78%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.194,mozilla,Memory Corruption
+CVE-2013-0769,,5.78%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.194,mozilla,Memory Corruption
 CVE-2013-0768,787,7.63%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.138,mozilla,Buffer Overflow
 CVE-2013-0767,125,5.82%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.139,mozilla,Use After Free
-CVE-2013-0766,416,4.71%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.143,mozilla,Use After Free
+CVE-2013-0766,416,4.71%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.143,mozilla,Use After Free
 CVE-2013-0764,326,3.15%,~ 89 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.059,mozilla,
 CVE-2013-0763,416,4.40%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.301,mozilla,Use After Free
-CVE-2013-0762,416,4.71%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.115,mozilla,Use After Free
+CVE-2013-0762,416,4.71%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.115,mozilla,Use After Free
 CVE-2013-0761,416,4.40%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.070,mozilla,Use After Free
 CVE-2013-0760,120,5.33%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.092,mozilla,Use After Free
 CVE-2013-0759,287,2.28%,~ 84 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:P/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.076,mozilla,Spoofing
-CVE-2013-0758,94,73.36%,~ 100 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.082,mozilla,Privilege Escalation
-CVE-2013-0757,20,60.86%,~ 99 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.102,mozilla,
-CVE-2013-0756,416,4.20%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.356,mozilla,Use After Free
-CVE-2013-0755,416,6.85%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.135,mozilla,Use After Free
+CVE-2013-0758,94,65.14%,~ 99 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.082,mozilla,Privilege Escalation
+CVE-2013-0757,20,57.25%,~ 99 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.102,mozilla,
+CVE-2013-0756,416,4.20%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.356,mozilla,Use After Free
+CVE-2013-0755,416,6.85%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.135,mozilla,Use After Free
 CVE-2013-0754,416,5.38%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.269,mozilla,Use After Free
 CVE-2013-0753,416,51.32%,~ 99 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.369,mozilla,Use After Free
-CVE-2013-0752,119,6.62%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.128,mozilla,Memory Corruption
+CVE-2013-0752,119,6.62%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:41:47.128,mozilla,Memory Corruption
 CVE-2013-0750,190,6.33%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.865,mozilla,Memory Corruption
 CVE-2013-0749,,5.80%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.812,mozilla,Memory Corruption
-CVE-2013-0748,200,2.00%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.621,mozilla,
+CVE-2013-0748,200,2.00%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.621,mozilla,
 CVE-2013-0747,20,2.19%,~ 83 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.822,mozilla,
 CVE-2013-0746,,4.49%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.798,mozilla,
 CVE-2013-0745,94,4.49%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.506,mozilla,
 CVE-2013-0744,416,6.15%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2013-01-13 20:00:00.000,2024-08-06 14:33:05.571,mozilla,Use After Free
-CVE-2012-5843,,5.78%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.467,mitre,Memory Corruption
-CVE-2012-5842,,4.79%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.952,mitre,Memory Corruption
+CVE-2012-5843,,5.78%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.467,mitre,Memory Corruption
+CVE-2012-5842,,4.79%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.952,mitre,Memory Corruption
 CVE-2012-5841,79,1.93%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.931,mitre,Cross Site Scripting
 CVE-2012-5840,416,6.07%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.951,mitre,Use After Free
-CVE-2012-5839,787,7.00%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.308,mitre,Use After Free
+CVE-2012-5839,787,7.00%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.308,mitre,Use After Free
 CVE-2012-5838,119,6.16%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.688,mitre,Memory Corruption
-CVE-2012-5835,190,8.53%,~ 96 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.009,mitre,Memory Corruption
-CVE-2012-5833,119,4.83%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:27.120,mitre,Memory Corruption
+CVE-2012-5835,190,8.53%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:28.009,mitre,Memory Corruption
+CVE-2012-5833,119,4.83%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:27.120,mitre,Memory Corruption
 CVE-2012-5830,416,3.81%,~ 91 %,8.8,HIGH,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H,Network,Low,None,Required,Unchanged,High,High,High,2.8,5.9,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:26.942,mitre,Memory Corruption
-CVE-2012-5829,787,8.44%,~ 96 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:27.115,mitre,Use After Free
-CVE-2012-4218,416,5.61%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.621,mitre,Use After Free
+CVE-2012-5829,787,8.44%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 21:21:27.115,mitre,Use After Free
+CVE-2012-4218,416,5.61%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.621,mitre,Use After Free
 CVE-2012-4217,416,6.16%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.588,mitre,Use After Free
 CVE-2012-4216,416,6.07%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.584,mitre,Use After Free
 CVE-2012-4215,416,6.07%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.597,mitre,Use After Free
 CVE-2012-4214,416,6.07%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.639,mitre,Use After Free
 CVE-2012-4213,416,6.16%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.583,mitre,Use After Free
-CVE-2012-4212,416,5.57%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.596,mitre,Use After Free
+CVE-2012-4212,416,5.57%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.596,mitre,Use After Free
 CVE-2012-4209,79,2.55%,~ 86 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.601,mitre,Cross Site Scripting
 CVE-2012-4207,79,2.78%,~ 87 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.618,mitre,Cross Site Scripting
-CVE-2012-4202,787,11.08%,~ 97 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.553,mitre,Buffer Overflow
+CVE-2012-4202,787,11.08%,~ 96 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.553,mitre,Buffer Overflow
 CVE-2012-4201,79,3.08%,~ 88 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-11-21 11:00:00.000,2024-08-06 20:28:07.572,mitre,Cross Site Scripting
 CVE-2012-4196,74,3.29%,~ 89 %,6.4,MEDIUM,AV:N/AC:L/Au:N/C:P/I:P/A:N,,,,,,,,,10.0,4.9,nvd@nist.gov,,2012-10-29 18:00:00.000,2024-08-06 20:28:07.586,mitre,
-CVE-2012-4195,79,1.90%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-29 18:00:00.000,2024-08-06 20:28:07.605,mitre,
+CVE-2012-4195,79,1.90%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-29 18:00:00.000,2024-08-06 20:28:07.605,mitre,
 CVE-2012-4194,79,2.83%,~ 87 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-29 18:00:00.000,2024-08-06 20:28:07.620,mitre,
-CVE-2012-4193,346,1.16%,~ 67 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-10-12 10:00:00.000,2024-08-06 20:28:07.579,mitre,
-CVE-2012-4192,264,1.41%,~ 73 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-12 10:00:00.000,2024-08-06 20:28:07.548,mitre,
+CVE-2012-4193,346,1.16%,~ 69 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-10-12 10:00:00.000,2024-08-06 20:28:07.579,mitre,
+CVE-2012-4192,264,1.41%,~ 74 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-12 10:00:00.000,2024-08-06 20:28:07.548,mitre,
 CVE-2012-4188,119,14.70%,~ 97 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.581,mitre,Memory Corruption
-CVE-2012-4187,119,6.84%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.557,mitre,Memory Corruption
+CVE-2012-4187,119,6.84%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.557,mitre,Memory Corruption
 CVE-2012-4186,119,14.70%,~ 97 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.558,mitre,Memory Corruption
-CVE-2012-4185,119,8.57%,~ 96 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.584,mitre,Memory Corruption
-CVE-2012-4184,79,1.80%,~ 79 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.586,mitre,
-CVE-2012-4183,416,4.80%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.544,mitre,Use After Free
-CVE-2012-4182,416,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.550,mitre,Use After Free
-CVE-2012-4181,416,4.80%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.581,mitre,Use After Free
+CVE-2012-4185,119,8.57%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.584,mitre,Memory Corruption
+CVE-2012-4184,79,1.80%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.586,mitre,
+CVE-2012-4183,416,4.80%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.544,mitre,Use After Free
+CVE-2012-4182,416,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.550,mitre,Use After Free
+CVE-2012-4181,416,4.80%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.581,mitre,Use After Free
 CVE-2012-4180,119,9.27%,~ 96 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.550,mitre,Use After Free
-CVE-2012-4179,416,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.529,mitre,Use After Free
+CVE-2012-4179,416,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:28:07.529,mitre,Use After Free
 CVE-2012-3995,125,5.02%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.039,mitre,Use After Free
 CVE-2012-3994,79,2.39%,~ 85 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.251,mitre,Cross Site Scripting
 CVE-2012-3993,269,42.61%,~ 99 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.342,mitre,
@@ -152,82 +152,82 @@ CVE-2012-3990,416,5.20%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,1
 CVE-2012-3988,416,5.20%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.248,mitre,Use After Free
 CVE-2012-3986,20,2.51%,~ 86 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.183,mitre,
 CVE-2012-3983,119,5.31%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.076,mitre,Memory Corruption
-CVE-2012-3982,,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.246,mitre,Memory Corruption
-CVE-2012-3980,94,2.35%,~ 84 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.189,mitre,
+CVE-2012-3982,,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-10-10 17:00:00.000,2024-08-06 20:21:04.246,mitre,Memory Corruption
+CVE-2012-3980,94,2.35%,~ 85 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.189,mitre,
 CVE-2012-3978,264,2.30%,~ 84 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.063,mitre,
-CVE-2012-3974,399,0.30%,~ 15 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.121,mitre,
+CVE-2012-3974,399,0.30%,~ 24 %,6.9,MEDIUM,AV:L/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,3.4,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.121,mitre,
 CVE-2012-3972,200,3.96%,~ 91 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:P/I:N/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.217,mitre,Out-of-Bounds
 CVE-2012-3970,399,5.19%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.253,mitre,Use After Free
-CVE-2012-3969,189,4.81%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.257,mitre,Use After Free
+CVE-2012-3969,189,4.81%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.257,mitre,Use After Free
 CVE-2012-3968,416,5.90%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.272,mitre,Memory Corruption
 CVE-2012-3967,787,4.39%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.119,mitre,Memory Corruption
 CVE-2012-3966,119,5.19%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.215,mitre,Memory Corruption
 CVE-2012-3964,399,5.24%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.323,mitre,Use After Free
 CVE-2012-3963,416,5.95%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.061,mitre,Use After Free
-CVE-2012-3962,,4.73%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.157,mitre,Use After Free
-CVE-2012-3961,416,6.66%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.212,mitre,Use After Free
+CVE-2012-3962,,4.73%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.157,mitre,Use After Free
+CVE-2012-3961,416,6.66%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.212,mitre,Use After Free
 CVE-2012-3960,416,5.41%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.035,mitre,Use After Free
-CVE-2012-3959,416,4.70%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.157,mitre,Use After Free
+CVE-2012-3959,416,4.70%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.157,mitre,Use After Free
 CVE-2012-3958,399,5.19%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.452,mitre,Use After Free
 CVE-2012-3957,787,7.76%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.192,mitre,Use After Free
 CVE-2012-3956,416,5.41%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 20:21:04.051,mitre,Use After Free
 CVE-2012-3105,119,3.62%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:50:05.516,mitre,Memory Corruption
-CVE-2012-1976,416,5.61%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.410,mitre,Use After Free
-CVE-2012-1975,416,5.61%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.624,mitre,Use After Free
-CVE-2012-1974,416,5.57%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.098,mitre,Use After Free
-CVE-2012-1973,416,5.57%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.077,mitre,Use After Free
-CVE-2012-1972,416,5.57%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.296,mitre,Use After Free
+CVE-2012-1976,416,5.61%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.410,mitre,Use After Free
+CVE-2012-1975,416,5.61%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.624,mitre,Use After Free
+CVE-2012-1974,416,5.57%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.098,mitre,Use After Free
+CVE-2012-1973,416,5.57%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.077,mitre,Use After Free
+CVE-2012-1972,416,5.57%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.296,mitre,Use After Free
 CVE-2012-1971,,3.81%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.272,mitre,Memory Corruption
-CVE-2012-1970,119,5.57%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.261,mitre,Memory Corruption
+CVE-2012-1970,119,5.57%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.261,mitre,Memory Corruption
 CVE-2012-1967,,3.95%,~ 91 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.258,mitre,
-CVE-2012-1964,,0.88%,~ 57 %,4.0,MEDIUM,AV:N/AC:H/Au:N/C:P/I:P/A:N,,,,,,,,,4.9,4.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.146,mitre,
-CVE-2012-1963,264,1.59%,~ 76 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.277,mitre,
-CVE-2012-1962,399,5.53%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.057,mitre,Memory Corruption
-CVE-2012-1961,20,2.09%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.266,mitre,
+CVE-2012-1964,,0.88%,~ 61 %,4.0,MEDIUM,AV:N/AC:H/Au:N/C:P/I:P/A:N,,,,,,,,,4.9,4.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.146,mitre,
+CVE-2012-1963,264,1.59%,~ 77 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.277,mitre,
+CVE-2012-1962,399,5.53%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.057,mitre,Memory Corruption
+CVE-2012-1961,20,2.09%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.266,mitre,
 CVE-2012-1959,264,2.43%,~ 85 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:P/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.307,mitre,
-CVE-2012-1958,399,4.70%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.375,mitre,Use After Free
+CVE-2012-1958,399,4.70%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.375,mitre,Use After Free
 CVE-2012-1957,79,2.06%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.171,mitre,Cross Site Scripting
-CVE-2012-1956,79,1.89%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.097,mitre,Cross Site Scripting
+CVE-2012-1956,79,1.89%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-08-29 10:00:00.000,2024-08-06 19:17:27.097,mitre,Cross Site Scripting
 CVE-2012-1955,,2.28%,~ 84 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.221,mitre,Spoofing
 CVE-2012-1954,399,4.39%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.129,mitre,Memory Corruption
 CVE-2012-1953,119,4.27%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.137,mitre,Memory Corruption
 CVE-2012-1952,399,3.63%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.237,mitre,Memory Corruption
-CVE-2012-1951,399,5.48%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.088,mitre,Memory Corruption
-CVE-2012-1949,,4.79%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.063,mitre,Memory Corruption
-CVE-2012-1948,,4.78%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.251,mitre,Memory Corruption
+CVE-2012-1951,399,5.48%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.088,mitre,Memory Corruption
+CVE-2012-1949,,4.79%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.063,mitre,Memory Corruption
+CVE-2012-1948,,4.78%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-07-18 10:00:00.000,2024-08-06 19:17:27.251,mitre,Memory Corruption
 CVE-2012-1947,119,4.58%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.208,mitre,Use After Free
 CVE-2012-1946,399,4.37%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.092,mitre,Use After Free
-CVE-2012-1945,200,0.46%,~ 32 %,2.9,LOW,AV:A/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,5.5,2.9,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.106,mitre,Information Disclosure
-CVE-2012-1944,79,1.81%,~ 79 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.112,mitre,Cross Site Scripting
-CVE-2012-1941,119,4.76%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.045,mitre,Use After Free
+CVE-2012-1945,200,0.46%,~ 41 %,2.9,LOW,AV:A/AC:M/Au:N/C:P/I:N/A:N,,,,,,,,,5.5,2.9,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.106,mitre,Information Disclosure
+CVE-2012-1944,79,1.81%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.112,mitre,Cross Site Scripting
+CVE-2012-1941,119,4.76%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.045,mitre,Use After Free
 CVE-2012-1940,399,4.44%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.221,mitre,Use After Free
 CVE-2012-1939,119,3.12%,~ 89 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.066,mitre,Memory Corruption
-CVE-2012-1938,,4.80%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.043,mitre,Memory Corruption
-CVE-2012-1937,,4.65%,~ 93 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.049,mitre,Memory Corruption
-CVE-2012-0479,,2.21%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.213,mitre,Spoofing
-CVE-2012-0478,264,3.47%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.189,mitre,
-CVE-2012-0477,79,2.01%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.102,mitre,Cross Site Scripting
-CVE-2012-0474,79,1.88%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.066,mitre,Cross Site Scripting
-CVE-2012-0473,189,1.65%,~ 77 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:P/I:N/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:30.999,mitre,
-CVE-2012-0472,119,4.07%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.010,mitre,Memory Corruption
-CVE-2012-0471,79,2.01%,~ 82 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.025,mitre,Cross Site Scripting
-CVE-2012-0470,119,10.17%,~ 96 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.022,mitre,
-CVE-2012-0469,399,7.29%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.062,mitre,Use After Free
-CVE-2012-0468,119,4.12%,~ 92 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.047,mitre,Memory Corruption
-CVE-2012-0467,,5.53%,~ 94 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.021,mitre,Memory Corruption
+CVE-2012-1938,,4.80%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.043,mitre,Memory Corruption
+CVE-2012-1937,,4.65%,~ 92 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 19:17:27.049,mitre,Memory Corruption
+CVE-2012-0479,,2.13%,~ 83 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.213,mitre,Spoofing
+CVE-2012-0478,264,3.43%,~ 90 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.189,mitre,
+CVE-2012-0477,79,1.94%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.102,mitre,Cross Site Scripting
+CVE-2012-0474,79,1.81%,~ 80 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.066,mitre,Cross Site Scripting
+CVE-2012-0473,189,1.59%,~ 77 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:P/I:N/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:30.999,mitre,
+CVE-2012-0472,119,4.02%,~ 91 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.010,mitre,Memory Corruption
+CVE-2012-0471,79,1.94%,~ 81 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.025,mitre,Cross Site Scripting
+CVE-2012-0470,119,10.05%,~ 96 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.022,mitre,
+CVE-2012-0469,399,7.20%,~ 95 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.062,mitre,Use After Free
+CVE-2012-0468,119,4.07%,~ 91 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.047,mitre,Memory Corruption
+CVE-2012-0467,,5.46%,~ 93 %,10.0,HIGH,AV:N/AC:L/Au:N/C:C/I:C/A:C,,,,,,,,,10.0,10.0,nvd@nist.gov,,2012-04-25 10:00:00.000,2024-08-06 18:23:31.021,mitre,Memory Corruption
 CVE-2012-0464,399,3.92%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:30.994,mitre,Memory Corruption
 CVE-2012-0463,20,4.06%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.019,mitre,Memory Corruption
-CVE-2012-0462,,3.74%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.041,mitre,Memory Corruption
+CVE-2012-0462,,3.74%,~ 90 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.041,mitre,Memory Corruption
 CVE-2012-0461,,3.30%,~ 89 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.034,mitre,Memory Corruption
-CVE-2012-0460,264,1.92%,~ 80 %,6.4,MEDIUM,AV:N/AC:L/Au:N/C:N/I:P/A:P,,,,,,,,,10.0,4.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.056,mitre,Spoofing
+CVE-2012-0460,264,1.92%,~ 81 %,6.4,MEDIUM,AV:N/AC:L/Au:N/C:N/I:P/A:P,,,,,,,,,10.0,4.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.056,mitre,Spoofing
 CVE-2012-0459,264,3.79%,~ 91 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.010,mitre,
 CVE-2012-0458,264,2.65%,~ 86 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.026,mitre,
-CVE-2012-0457,399,6.45%,~ 95 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.006,mitre,Use After Free
+CVE-2012-0457,399,6.45%,~ 94 %,9.3,HIGH,AV:N/AC:M/Au:N/C:C/I:C/A:C,,,,,,,,,8.6,10.0,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.006,mitre,Use After Free
 CVE-2012-0456,200,2.54%,~ 86 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:P/I:N/A:N,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.011,mitre,Use After Free
-CVE-2012-0455,79,1.69%,~ 77 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:30.984,mitre,Cross Site Scripting
+CVE-2012-0455,79,1.69%,~ 78 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:30.984,mitre,Cross Site Scripting
 CVE-2012-0454,399,3.30%,~ 89 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:31.073,mitre,Use After Free
 CVE-2012-0452,399,3.04%,~ 88 %,7.5,HIGH,AV:N/AC:L/Au:N/C:P/I:P/A:P,,,,,,,,,10.0,6.4,nvd@nist.gov,,2012-02-11 02:00:00.000,2024-08-06 18:23:31.063,mitre,
 CVE-2012-0451,94,2.33%,~ 84 %,4.3,MEDIUM,AV:N/AC:M/Au:N/C:N/I:P/A:N,,,,,,,,,8.6,2.9,nvd@nist.gov,,2012-03-14 19:00:00.000,2024-08-06 18:23:30.980,mitre,Cross Site Scripting
 CVE-2012-0441,119,2.89%,~ 88 %,5.0,MEDIUM,AV:N/AC:L/Au:N/C:N/I:N/A:P,,,,,,,,,10.0,2.9,nvd@nist.gov,,2012-06-05 23:00:00.000,2024-08-06 18:23:31.031,mitre,
-CVE-2011-3062,682,1.62%,~ 76 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-03-30 22:00:00.000,2024-08-06 23:22:27.308,mitre,Out-of-Bounds
-CVE-2011-3026,190,73.04%,~ 100 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-02-16 20:00:00.000,2024-08-06 23:22:26.978,mitre,Buffer Overflow
+CVE-2011-3062,682,1.62%,~ 77 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-03-30 22:00:00.000,2024-08-06 23:22:27.308,mitre,Out-of-Bounds
+CVE-2011-3026,190,73.04%,~ 99 %,6.8,MEDIUM,AV:N/AC:M/Au:N/C:P/I:P/A:P,,,,,,,,,8.6,6.4,nvd@nist.gov,,2012-02-16 20:00:00.000,2024-08-06 23:22:26.978,mitre,Buffer Overflow
