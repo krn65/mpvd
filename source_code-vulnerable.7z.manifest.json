@@ -1,10 +1,10 @@
 {
   "archive_inputs_version": 2,
-  "archive_name": "source_code-vulnerable.7z",
-  "archive_sha256": "75f2f718c8fef3ba6d9b6df39268d85dd7e2728ba4150a738258a55353ed5b15",
-  "file_count": 12920,
-  "generated_at": "2026-11-29T05:41:32.838215+00:00",
   "source_directory": "source_code-vulnerable",
-  "total_size": 838877147,
-  "tree_sha256": "d0424cc0b1873b3e420f6fd550ef0c942c89fe94f6ddbe48a035a02e5773c83f"
+  "file_count": 13058,
+  "total_size": 851736357,
+  "tree_sha256": "e2b02bd6226f3997d0461995cb6a5494d295620464afa10b86fb66846b52e862",
+  "archive_name": "source_code-vulnerable.7z",
+  "archive_sha256": "973c0f630bc65df6abb13f2f58249afca472778ac5e2e7db69b26e3b27e7f61f",
+  "generated_at": "2026-12-14T01:04:50.826666+00:00"
 }

@@ -16,7 +16,7 @@ From the repository root, run the offline validator with Python 3.9+ and `bsdtar
 python3 validate.py
 ```
 
-The script checks `SHA256SUMS`, validates Bugzilla IDs and revision-based filenames in `source_pairs.csv`, and streams both archives without unpacking them to disk. It checks archive names, hashes, file counts and total sizes against the manifests, rejects duplicate or missing indexed files, and verifies both uncompressed file hashes for each pair. The current release has 49 checksums and 1,419 pairs. The script reports the first failure and exits with a nonzero status.
+The script checks `SHA256SUMS`, validates Bugzilla IDs and revision-based filenames in `source_pairs.csv`, and streams both archives without unpacking them to disk. It checks archive names, hashes, file counts and total sizes against the manifests, rejects duplicate or missing indexed files, and verifies both uncompressed file hashes for each pair. On success, it reports the number of checksums and source pairs verified. The script reports the first failure and exits with a nonzero status.
 
 These checks establish consistency within the download. They do not reconstruct the original input tree or independently verify commit ancestry.
 
@@ -61,6 +61,6 @@ The `source_code-vulnerable.7z` file contains a folder of `"vulnerable"` (older)
 
 Each source code filename is labeled as `bug_id`-`revision_id`-`status`-`original_filename`.`extension`. The `bug_id` refers to the Bugzilla entry. The `revision_id` identifies the revision for that file version, resolved through [Phabricator](https://phabricator.services.mozilla.com/), [Mercurial](https://hg.mozilla.org/), or the [Firefox repository on GitHub](https://github.com/mozilla-firefox/firefox). The `status` refers to either `vulnerable` (old) or `fixed` (new) source code. The `original_filename` represents the name of the file that was changed. When writing the file, the filename was adjusted by replacing backslashes (`\`) with underscores (`_`). The `extension` refers to the file extension.
 
-Each `.7z` archive contains `12,920` source code files from all Mozilla products with a variety of file extensions. Only `4,594` of the total `6,238` unique Bug IDs are represented from the downloaded source code files. The source corpus pairs `fixed` and `vulnerable` versions. The archives may include legacy zero-byte files.
+Each `.7z` archive contains `13,058` source code files from all Mozilla products with a variety of file extensions. Only `4,732` of the total `6,238` unique Bug IDs are represented from the downloaded source code files. The source corpus pairs `fixed` and `vulnerable` versions. The archives may include legacy zero-byte files.
 
 Source collection considers public Bugzilla entries with a status of `Closed` that have either an attachments table or a supported explicit Firefox GitHub landing link. The collector checks supported GitHub landings first and falls back to review attachments when needed.

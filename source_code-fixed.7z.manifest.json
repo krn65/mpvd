@@ -1,10 +1,10 @@
 {
   "archive_inputs_version": 2,
-  "archive_name": "source_code-fixed.7z",
-  "archive_sha256": "ca68b9e50b3bdf0a907ade5f00274df13124281330a612b4c177f6ca18f02ce4",
-  "file_count": 12920,
-  "generated_at": "2026-11-29T05:38:18.393803+00:00",
   "source_directory": "source_code-fixed",
-  "total_size": 842706875,
-  "tree_sha256": "7a0aa22cdd1f0c07d8506f992052f83944d24f53dc8b7d9c8d8673c2d7d4ebf6"
+  "file_count": 13058,
+  "total_size": 855598469,
+  "tree_sha256": "abc233c32d3dbaa77c17f920525e447e33f4193539acec3ab8c2259813e85956",
+  "archive_name": "source_code-fixed.7z",
+  "archive_sha256": "475272ad5957b7f5380918c6bcaaa42929924ae87670cd34afd8ac74850fa599",
+  "generated_at": "2026-12-14T01:01:53.919929+00:00"
 }
